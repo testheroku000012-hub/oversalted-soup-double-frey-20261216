@@ -6,8 +6,8 @@ Writes the rescue plan to /output/entry.txt. Standard library only.
 import os
 
 PLAN = """Double it, don't drain it.
-1. Tip the soup into your largest pot. Add 1.5 litres kettle-boiled water and 250 g rinsed red lentils.
-2. Simmer 12 minutes, stirring twice, until the lentils collapse; stir in 300 g frozen peas for the last 3 minutes.
+1. Tip the soup into a big pot, at least 4 litres. Add 1.5 litres kettle-boiled water and 200 g rinsed split red lentils.
+2. Simmer 12 minutes, stirring twice; split lentils soften fast and thicken it. Stir in 300 g frozen peas for the last 3 minutes.
 3. Taste. Still salty? Add 250 ml hot water and simmer 2 minutes more.
 4. Stir in 1 tablespoon lemon juice, 1 tablespoon olive oil and chopped herbs; rest 1 minute.
 5. Serve now; cool the extra and freeze it in portions.
